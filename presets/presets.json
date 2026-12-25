@@ -1,0 +1,909 @@
+{
+ "presets": [
+  {
+   "folder": "Guitar",
+   "name": "Prism Lead",
+   "values": {
+    "volume": -7.4,
+    "dist_on": true,
+    "delay_on": true,
+    "dist_model": 1,
+    "drive": 70.0,
+    "dist_tone": 15.0,
+    "dly_model": 1,
+    "dly_time": 440.0,
+    "dly_mix": 25.0,
+    "cab_model": 1,
+    "rev_model": 7,
+    "decay": 55.0,
+    "rev_mix": 22.0
+   },
+   "number": 0
+  },
+  {
+   "folder": "Guitar",
+   "name": "Sunburst Crunch",
+   "values": {
+    "volume": -2.9,
+    "delay_on": true,
+    "dly_time": 280.0,
+    "feedback": 20.0,
+    "dly_mix": 18.0,
+    "amp_model": 1,
+    "amp_gain": 60.0,
+    "middle": 2.0,
+    "rev_mix": 14.0
+   }
+  },
+  {
+   "folder": "Guitar",
+   "name": "Treble Boost Orchestra",
+   "values": {
+    "volume": -8.8,
+    "dist_on": true,
+    "delay_on": true,
+    "drive": 80.0,
+    "dly_model": 4,
+    "dly_time": 800.0,
+    "feedback": 45.0,
+    "amp_model": 2,
+    "amp_gain": 70.0,
+    "cab_model": 2
+   }
+  },
+  {
+   "folder": "Guitar",
+   "name": "Funk Envelope",
+   "values": {
+    "volume": -3.3,
+    "mod_on": true,
+    "dyn_on": true,
+    "mod_model": 4,
+    "depth": 45.0,
+    "tweak": 70.0,
+    "mod_mix": 100.0,
+    "amp_model": 5,
+    "amp_gain": 30.0,
+    "cab_model": 7,
+    "threshold": -26.0,
+    "rev_model": 3,
+    "rev_mix": 10.0
+   }
+  },
+  {
+   "folder": "Guitar",
+   "name": "Doom Riff",
+   "values": {
+    "volume": -3.8,
+    "pitch_on": true,
+    "dist_on": true,
+    "pitch_mode": "Drop Tune",
+    "semis": -3,
+    "drive": 70.0,
+    "amp_model": 4,
+    "amp_gain": 75.0,
+    "bass": 3.0,
+    "rev_model": 3,
+    "rev_mix": 10.0
+   }
+  },
+  {
+   "folder": "Guitar",
+   "name": "Phase Rhythm",
+   "values": {
+    "volume": -2.6,
+    "mod_on": true,
+    "rate": 0.5,
+    "depth": 60.0,
+    "tweak": 30.0,
+    "mod_mix": 100.0,
+    "amp_model": 3,
+    "cab_model": 2,
+    "rev_mix": 15.0
+   }
+  },
+  {
+   "folder": "Guitar",
+   "name": "Stadium Crunch Stack",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": true,
+    "delay_on": false,
+    "mod_on": false,
+    "amp_on": true,
+    "cab_on": true,
+    "dyn_on": false,
+    "rev_on": true,
+    "master_on": true,
+    "dist_model": 7,
+    "drive": 40,
+    "amp_model": 1,
+    "amp_gain": 65,
+    "cab_model": 0,
+    "rev_model": 0,
+    "rev_mix": 15,
+    "volume": -2.9
+   }
+  },
+  {
+   "folder": "Guitar",
+   "name": "Phase Funk Clean",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": false,
+    "delay_on": false,
+    "mod_on": true,
+    "amp_on": true,
+    "cab_on": true,
+    "dyn_on": true,
+    "rev_on": true,
+    "master_on": true,
+    "amp_model": 5,
+    "amp_gain": 25,
+    "treble": 3,
+    "cab_model": 3,
+    "mod_model": 0,
+    "rate": 0.5,
+    "depth": 55,
+    "mod_mix": 50,
+    "dyn_model": 0,
+    "threshold": -26,
+    "ratio": 5,
+    "rev_model": 0,
+    "rev_mix": 10,
+    "volume": -4.9
+   }
+  },
+  {
+   "folder": "Guitar",
+   "name": "Wah Funk Strut",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": false,
+    "delay_on": false,
+    "mod_on": true,
+    "amp_on": true,
+    "cab_on": true,
+    "dyn_on": true,
+    "rev_on": false,
+    "master_on": true,
+    "amp_model": 3,
+    "amp_gain": 25,
+    "cab_model": 3,
+    "mod_model": 4,
+    "depth": 70,
+    "tweak": 60,
+    "mod_mix": 80,
+    "dyn_model": 0,
+    "threshold": -28,
+    "ratio": 6,
+    "volume": -4.4
+   }
+  },
+  {
+   "folder": "Guitar",
+   "name": "Triangle Fuzz Solo",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": true,
+    "delay_on": true,
+    "mod_on": false,
+    "amp_on": true,
+    "cab_on": true,
+    "dyn_on": false,
+    "rev_on": true,
+    "master_on": true,
+    "dist_model": 1,
+    "drive": 70,
+    "amp_model": 0,
+    "amp_gain": 50,
+    "cab_model": 0,
+    "dly_model": 2,
+    "dly_time": 420,
+    "feedback": 35,
+    "dly_mix": 20,
+    "rev_model": 4,
+    "rev_mix": 18,
+    "volume": -5.0
+   }
+  },
+  {
+   "folder": "Guitar",
+   "name": "Space Echo Lead",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": true,
+    "delay_on": true,
+    "mod_on": false,
+    "amp_on": true,
+    "cab_on": true,
+    "dyn_on": false,
+    "rev_on": true,
+    "master_on": true,
+    "dist_model": 4,
+    "drive": 50,
+    "amp_model": 6,
+    "amp_gain": 60,
+    "cab_model": 1,
+    "dly_model": 0,
+    "dly_div": "1/8D",
+    "feedback": 45,
+    "wobble": 40,
+    "dly_mix": 30,
+    "rev_model": 7,
+    "rev_mix": 20,
+    "volume": -9.1
+   }
+  },
+  {
+   "folder": "Guitar",
+   "name": "Talk Box Rocker",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": true,
+    "delay_on": false,
+    "mod_on": true,
+    "amp_on": true,
+    "cab_on": true,
+    "dyn_on": false,
+    "rev_on": true,
+    "master_on": true,
+    "dist_model": 5,
+    "drive": 55,
+    "amp_model": 1,
+    "amp_gain": 55,
+    "cab_model": 0,
+    "mod_model": 6,
+    "tweak": 50,
+    "mod_mix": 80,
+    "rev_model": 0,
+    "rev_mix": 10,
+    "volume": -4.8
+   }
+  },
+  {
+   "folder": "Guitar",
+   "name": "Laurel Canyon Strum",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": false,
+    "delay_on": false,
+    "mod_on": true,
+    "amp_on": true,
+    "cab_on": true,
+    "dyn_on": false,
+    "rev_on": true,
+    "master_on": true,
+    "amp_model": 5,
+    "amp_gain": 20,
+    "cab_model": 7,
+    "mod_model": 5,
+    "rate": 0.7,
+    "depth": 35,
+    "mod_mix": 35,
+    "rev_model": 0,
+    "rev_mix": 20,
+    "machine": 1,
+    "m_drive": 25,
+    "volume": 3.2
+   }
+  },
+  {
+   "folder": "Guitar",
+   "name": "Prog Rotary Organ Gtr",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": true,
+    "delay_on": false,
+    "mod_on": true,
+    "amp_on": true,
+    "cab_on": true,
+    "dyn_on": false,
+    "rev_on": true,
+    "master_on": true,
+    "dist_model": 4,
+    "drive": 35,
+    "amp_model": 2,
+    "amp_gain": 45,
+    "cab_model": 2,
+    "mod_model": 3,
+    "rate": 5.0,
+    "depth": 60,
+    "mod_mix": 60,
+    "rev_model": 4,
+    "rev_mix": 20,
+    "volume": -4.2
+   }
+  },
+  {
+   "folder": "Bass",
+   "name": "Disco Pick",
+   "values": {
+    "volume": -1.3,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": false,
+    "preamp": 5,
+    "dyn_model": 1,
+    "threshold": -22.0,
+    "machine": 1,
+    "m_high": 1.5
+   }
+  },
+  {
+   "folder": "Bass",
+   "name": "Stack Rumble",
+   "values": {
+    "volume": 0.8,
+    "rev_on": false,
+    "amp_model": 7,
+    "amp_gain": 55.0,
+    "bass": 4.0,
+    "cab_model": 5,
+    "machine": 1
+   }
+  },
+  {
+   "folder": "Bass",
+   "name": "Envelope Funk",
+   "values": {
+    "volume": -5.9,
+    "mod_on": true,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": false,
+    "preamp": 5,
+    "mod_model": 4,
+    "depth": 40.0,
+    "tweak": 75.0,
+    "mod_mix": 80.0
+   }
+  },
+  {
+   "folder": "Bass",
+   "name": "Fuzz Prog",
+   "values": {
+    "volume": -1.9,
+    "dist_on": true,
+    "rev_on": false,
+    "dist_model": 1,
+    "drive": 60.0,
+    "dist_mix": 60.0,
+    "amp_model": 7,
+    "cab_model": 5
+   }
+  },
+  {
+   "folder": "Bass",
+   "name": "Flatwound Soul",
+   "values": {
+    "volume": 2.7,
+    "amp_on": false,
+    "cab_on": false,
+    "rev_on": false,
+    "preamp": 6,
+    "warmth": 40.0,
+    "machine": 6,
+    "m_highcut": 8000.0
+   }
+  },
+  {
+   "folder": "Bass",
+   "name": "Disco Octave Bass",
+   "values": {
+    "in_on": true,
+    "pitch_on": true,
+    "dist_on": false,
+    "delay_on": false,
+    "mod_on": false,
+    "amp_on": true,
+    "cab_on": true,
+    "dyn_on": true,
+    "rev_on": false,
+    "master_on": true,
+    "pitch_mode": "Octaves",
+    "pitch_mix": 35,
+    "amp_model": 7,
+    "amp_gain": 40,
+    "cab_model": 5,
+    "dyn_model": 1,
+    "threshold": -24,
+    "ratio": 4,
+    "volume": -0.7
+   }
+  },
+  {
+   "folder": "Bass",
+   "name": "Envelope Funk Bass",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": false,
+    "delay_on": false,
+    "mod_on": true,
+    "amp_on": true,
+    "cab_on": true,
+    "dyn_on": true,
+    "rev_on": false,
+    "master_on": true,
+    "amp_model": 7,
+    "cab_model": 6,
+    "mod_model": 4,
+    "depth": 65,
+    "tweak": 55,
+    "mod_mix": 70,
+    "dyn_model": 0,
+    "threshold": -26,
+    "volume": -2.8
+   }
+  },
+  {
+   "folder": "Drums",
+   "name": "Dead Kit",
+   "values": {
+    "volume": -3.1,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "preamp": 2,
+    "dyn_model": 3,
+    "threshold": -22.0,
+    "rev_model": 3,
+    "rev_mix": 8.0,
+    "machine": 1,
+    "m_drive": 35.0
+   }
+  },
+  {
+   "folder": "Drums",
+   "name": "Arena Toms",
+   "values": {
+    "volume": -3.9,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "dyn_model": 2,
+    "threshold": -18.0,
+    "rev_model": 4,
+    "decay": 55.0,
+    "rev_mix": 30.0,
+    "machine": 3
+   }
+  },
+  {
+   "folder": "Drums",
+   "name": "Phased Kit",
+   "values": {
+    "mod_on": true,
+    "amp_on": false,
+    "cab_on": false,
+    "mod_model": 2,
+    "rate": 0.2,
+    "depth": 70.0,
+    "tweak": 60.0,
+    "mod_mix": 60.0,
+    "rev_mix": 15.0,
+    "machine": 1,
+    "volume": 0.1
+   }
+  },
+  {
+   "folder": "Drums",
+   "name": "Disco Floor",
+   "values": {
+    "volume": -4.6,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "preamp": 7,
+    "dyn_model": 3,
+    "attack": 15.0,
+    "rev_mix": 18.0,
+    "machine": 3
+   }
+  },
+  {
+   "folder": "Drums",
+   "name": "Big Room",
+   "values": {
+    "volume": -4.7,
+    "amp_on": false,
+    "cab_on": false,
+    "mic": 4,
+    "rev_model": 1,
+    "decay": 55.0,
+    "machine": 1,
+    "m_drive": 40.0
+   }
+  },
+  {
+   "folder": "Drums",
+   "name": "Dead Room Kit",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": false,
+    "delay_on": false,
+    "mod_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": false,
+    "master_on": true,
+    "mic": 1,
+    "dyn_model": 2,
+    "threshold": -22,
+    "ratio": 6,
+    "machine": 1,
+    "m_drive": 35,
+    "volume": -0.4
+   }
+  },
+  {
+   "folder": "Drums",
+   "name": "Disco Plate Kit",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": false,
+    "delay_on": false,
+    "mod_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": true,
+    "master_on": true,
+    "dyn_model": 1,
+    "threshold": -20,
+    "rev_model": 0,
+    "rev_mix": 20,
+    "machine": 6,
+    "volume": -2.9
+   }
+  },
+  {
+   "folder": "Vocals",
+   "name": "Operatic Stack",
+   "values": {
+    "volume": -3.5,
+    "pitch_on": true,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "pitch_mode": "Doubler",
+    "fine": 12.0,
+    "pitch_mix": 55.0,
+    "dyn_model": 1,
+    "decay": 50.0
+   }
+  },
+  {
+   "folder": "Vocals",
+   "name": "Soul Plate",
+   "values": {
+    "volume": -5.5,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "preamp": 4,
+    "dyn_model": 2,
+    "threshold": -18.0,
+    "machine": 1
+   }
+  },
+  {
+   "folder": "Vocals",
+   "name": "Talk Box Lead",
+   "values": {
+    "volume": -8.0,
+    "mod_on": true,
+    "mod_model": 6,
+    "tweak": 60.0,
+    "mod_mix": 100.0,
+    "amp_model": 4,
+    "amp_gain": 50.0,
+    "rev_model": 3,
+    "rev_mix": 10.0
+   }
+  },
+  {
+   "folder": "Vocals",
+   "name": "Echo Chamber",
+   "values": {
+    "volume": -2.1,
+    "delay_on": true,
+    "amp_on": false,
+    "cab_on": false,
+    "dly_model": 1,
+    "dly_time": 300.0,
+    "feedback": 30.0,
+    "dly_mix": 20.0,
+    "rev_model": 1,
+    "rev_mix": 22.0
+   }
+  },
+  {
+   "folder": "Vocals",
+   "name": "Rock Shout",
+   "values": {
+    "volume": -4.1,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "preamp": 1,
+    "in_gain": 8.0,
+    "warmth": 60.0,
+    "dyn_model": 2,
+    "threshold": -26.0,
+    "ratio": 8.0,
+    "rev_mix": 15.0
+   }
+  },
+  {
+   "folder": "Vocals",
+   "name": "Soul Plate Lead",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": false,
+    "delay_on": false,
+    "mod_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": true,
+    "master_on": true,
+    "preamp": 4,
+    "dyn_model": 1,
+    "threshold": -22,
+    "rev_model": 0,
+    "rev_mix": 25,
+    "predelay": 40,
+    "volume": -5.0
+   }
+  },
+  {
+   "folder": "Vocals",
+   "name": "Glam Echo Vox",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": false,
+    "delay_on": true,
+    "mod_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": true,
+    "master_on": true,
+    "preamp": 1,
+    "dyn_model": 2,
+    "threshold": -22,
+    "dly_model": 3,
+    "dly_time": 120,
+    "feedback": 15,
+    "dly_mix": 20,
+    "rev_model": 4,
+    "rev_mix": 20,
+    "volume": -4.8
+   }
+  },
+  {
+   "folder": "Mix Bus",
+   "name": "24-Track Glue",
+   "values": {
+    "volume": -2.5,
+    "in_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": false,
+    "dyn_model": 3,
+    "dyn_pos": "Post",
+    "threshold": -14.0,
+    "ratio": 2.0,
+    "machine": 1,
+    "m_drive": 30.0
+   }
+  },
+  {
+   "folder": "Mix Bus",
+   "name": "Console Warmth",
+   "values": {
+    "volume": -1.3,
+    "in_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "rev_on": false,
+    "machine": 3,
+    "m_drive": 35.0,
+    "m_low": 1.0,
+    "m_high": 1.0
+   }
+  },
+  {
+   "folder": "Mix Bus",
+   "name": "Phase Sweep",
+   "values": {
+    "volume": -0.5,
+    "in_on": false,
+    "mod_on": true,
+    "amp_on": false,
+    "cab_on": false,
+    "rev_on": false,
+    "rate": 0.1,
+    "mod_mix": 40.0,
+    "machine": 1
+   }
+  },
+  {
+   "folder": "Mix Bus",
+   "name": "Disco Pump",
+   "values": {
+    "volume": -4.6,
+    "in_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": false,
+    "dyn_model": 3,
+    "dyn_pos": "Post",
+    "attack": 20.0,
+    "release": 120.0,
+    "machine": 3,
+    "m_low": 2.0,
+    "m_high": 2.0
+   }
+  },
+  {
+   "folder": "Mix Bus",
+   "name": "8-Track Car",
+   "values": {
+    "volume": -0.9,
+    "in_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "rev_on": false,
+    "machine": 7,
+    "m_drive": 35.0
+   }
+  },
+  {
+   "folder": "Mix Bus",
+   "name": "24-Track Warmth",
+   "values": {
+    "in_on": false,
+    "pitch_on": false,
+    "dist_on": false,
+    "delay_on": false,
+    "mod_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": false,
+    "master_on": true,
+    "dyn_model": 3,
+    "dyn_pos": "Post",
+    "threshold": -16,
+    "ratio": 2,
+    "machine": 1,
+    "m_drive": 40,
+    "volume": -2.7
+   }
+  },
+  {
+   "folder": "Mastering",
+   "name": "1977 Tape Master",
+   "values": {
+    "in_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": false,
+    "dyn_model": 3,
+    "dyn_pos": "Post",
+    "threshold": -12.0,
+    "ratio": 2.0,
+    "machine": 2,
+    "m_drive": 25.0,
+    "m_lowcut": 25.0,
+    "volume": 0.1
+   }
+  },
+  {
+   "folder": "Mastering",
+   "name": "Vinyl LP",
+   "values": {
+    "volume": 3.8,
+    "in_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "rev_on": false,
+    "machine": 4,
+    "m_lowcut": 30.0
+   }
+  },
+  {
+   "folder": "Mastering",
+   "name": "FM Broadcast",
+   "values": {
+    "volume": 0.5,
+    "in_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": false,
+    "dyn_model": 7,
+    "dyn_pos": "Post",
+    "threshold": -10.0,
+    "machine": 5,
+    "m_drive": 35.0
+   }
+  },
+  {
+   "folder": "Mastering",
+   "name": "Console Glue",
+   "values": {
+    "volume": -0.4,
+    "in_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": false,
+    "dyn_model": 1,
+    "dyn_pos": "Post",
+    "threshold": -10.0,
+    "ratio": 2.0,
+    "machine": 3
+   }
+  },
+  {
+   "folder": "Mastering",
+   "name": "Clean Loud",
+   "values": {
+    "volume": -1.1,
+    "in_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": false,
+    "dyn_model": 7,
+    "dyn_pos": "Post",
+    "threshold": -8.0
+   }
+  },
+  {
+   "folder": "Mastering",
+   "name": "Gatefold Vinyl",
+   "values": {
+    "in_on": false,
+    "pitch_on": false,
+    "dist_on": false,
+    "delay_on": false,
+    "mod_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": false,
+    "master_on": true,
+    "dyn_model": 1,
+    "dyn_pos": "Post",
+    "threshold": -12,
+    "ratio": 2,
+    "machine": 4,
+    "m_drive": 20,
+    "volume": 1.2
+   }
+  }
+ ]
+}

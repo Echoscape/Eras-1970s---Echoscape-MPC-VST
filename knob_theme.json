@@ -1,0 +1,16 @@
+{
+ "knobs": {
+  "skirt": {
+   "type": "skirt",
+   "pointer": "ff9a3c"
+  }
+ },
+ "pages": {
+  "*": {
+   "knob": "skirt"
+  }
+ },
+ "stomp": "ff9a3c",
+ "rocker": "ff9a3c",
+ "frames": 64
+}
